@@ -1,3 +1,3 @@
-Welcome to the wrote_notes wiki!
+Welcome to the noteWorthy wiki!
 
-#Wrote Notes proposal
+# noteWorthy proposal
