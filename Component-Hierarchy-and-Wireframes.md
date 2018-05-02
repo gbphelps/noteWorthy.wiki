@@ -3,7 +3,7 @@ App
    * Left-hand menu
       * options
       * main navigation
-   * Slide-in menu
+   * Slide-in menu (This module provides all of the functionality)
       * Note List
          * Active notebook icon
          * Note entry
@@ -18,4 +18,9 @@ App
    * Active note
       * Note options bar
       * Text formatting bar
+* Sign up
+   * Federated Login
+   * Email/Password/Submit
+* Log in
+ 
       
