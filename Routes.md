@@ -1,18 +1,18 @@
 Front-end
 
-/users/new
-* signup
-/session/new
-* login
-/notebooks/:id
-* left nav for all notes
+*/users/new
+   * signup
+*/session/new
+   * login
+*/notebooks/:id
+   * left nav for all notes
 * right pane for active note
-/notes/:id
+   * /notes/:id
 * full-page text editor
-/notes/new
+   * /notes/new
 * full-page text editor for new note
-/notebooks
-/tags
+* /notebooks
+* /tags
 
 
 
