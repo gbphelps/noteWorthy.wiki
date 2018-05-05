@@ -1,8 +1,24 @@
-App
-* General
-   * Left-hand menu
-      * options
-      * main navigation
+# Functional Component Hierarchy
+   * Root
+      * Nav bar
+      * Left pane (conditional logic for render)
+      * Rich text editing field
+# Nav Bar
+   * Components
+      * Menu 1
+      * Menu 2
+      * Profile image
+   * State slice
+      * Session (only need to know current user for routing)
+# Left Pane
+
+# Editing Field
+
+
+
+
+
+
    * Slide-in menu (This module provides all of the functionality)
       * Note List
          * Active notebook icon
