@@ -1,41 +1,50 @@
 # Functional Component Hierarchy
    * Root
-      * Nav bar
-      * Left pane (conditional logic for render)
-      * Rich text editing field
+      * Nav Bar
+      * Left Pane (conditional logic for render)
+      * Rich Text Editing Field
 # Nav Bar
    * Components
       * Menu 1
       * Menu 2
-      * Profile image
-   * State slice
-      * Session (only need to know current user for routing)
+      * Profile Image
+   * State:
+      * Session
 # Left Pane
- * Notes
-   * cat
- * Notebook List
-   * Notebook search bar
-   * Notebooks
- * Tags List
-   * Tags search bar
- * Account
-   * Pop-up menu, fixed bottom
-
+ * Notes Pane
+   * Components:
+      * Reminders
+      * Notes
+   * State:
+     * Notes
+     * Notebooks
+     * Reminders
+   * Route: /notes
+ * Notebook Pane
+   * Components:
+      * Search Bar
+      * Notebooks
+   * State:
+      * Notebooks
+   * Route: /notebooks
+ * Tags Pane
+   * Components:
+      * Tags Search Bar
+      * Tags
+   * State: tags
+   * Route: /tags
 # Editing Field
-
-
-
-
-
-
-   
-     
-   * Active note
-      * Note options bar
-      * Text formatting bar
-* Sign up
-   * Federated Login
+ * Components:
+   * Note options
+   * Note editing tools
+   * Tagging and notebooks toolbar
+ * State: active note
+   * Route: /notes/:id
+# Sign Up / Log In
+   * Demo Login
    * Email/Password/Submit
-* Log in
+   * Route
+      * Signup: /users/new 
+      * Login: /login
  
       
