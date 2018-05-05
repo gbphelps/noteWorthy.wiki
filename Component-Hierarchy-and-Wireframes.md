@@ -11,6 +11,17 @@
    * State slice
       * Session (only need to know current user for routing)
 # Left Pane
+ * Notes
+      * Active notebook icon
+      * Note entry
+         * on hover: Note options bar (simplified)
+   * Notebook List
+      * Notebook search bar
+      * Notebooks
+   * Tags List
+      * Tags search bar
+   * Account
+      * Pop-up menu, fixed bottom
 
 # Editing Field
 
@@ -19,18 +30,8 @@
 
 
 
-   * Slide-in menu (This module provides all of the functionality)
-      * Note List
-         * Active notebook icon
-         * Note entry
-            * on hover: Note options bar (simplified)
-      * Notebook List
-         * Notebook search bar
-         * Notebooks
-      * Tags List
-         * Tags search bar
-      * Account
-         * Pop-up menu, fixed bottom
+   
+     
    * Active note
       * Note options bar
       * Text formatting bar
