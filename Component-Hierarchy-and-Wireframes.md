@@ -64,7 +64,8 @@
  * State: active note
    * Route: /notes/:id
 
-
+## Editing Field
+![Editing Field](https://github.com/gbphelps/nW_sandbox/blob/master/Wireframes/Note%20Editor.png)
 
 
 # Sign Up / Log In
