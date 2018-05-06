@@ -33,6 +33,9 @@
       * Tags
    * State: tags
    * Route: /tags
+
+
+
 # Editing Field
  * Components:
    * Note options
@@ -40,12 +43,15 @@
    * Tagging and notebooks toolbar
  * State: active note
    * Route: /notes/:id
+
+
+
+
 # Sign Up / Log In
    * Demo Login
    * Email/Password/Submit
    * Route
       * Signup: /users/new 
       * Login: /login
-![Login/Signup Page](https://github.com/gbphelps/nW_sandbox/blob/master/CSS%20Sandbox/Wireframes/Login.png)
- 
+![Login/Signup Page](https://github.com/gbphelps/nW_sandbox/blob/master/Wireframes/Login.png)
       
