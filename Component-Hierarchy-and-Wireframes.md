@@ -16,13 +16,17 @@
 
 # Left Pane
  * Notes Pane
+   ![Notes Header](https://github.com/gbphelps/nW_sandbox/blob/master/Wireframes/Notes%20header.png)
    * Components:
-      * Reminders
+      * Notifications
+      ![Notifications](https://github.com/gbphelps/nW_sandbox/blob/master/Wireframes/notifications.png)
       * Notes
+      ![Notes Pane](https://github.com/gbphelps/nW_sandbox/blob/master/Wireframes/notes.png)
+
    * State:
      * Notes
      * Notebooks
-     * Reminders
+     * Notifications
    * Route: /notes
  * Notebook Pane
    * Components:
@@ -36,11 +40,9 @@
       * Tags Search Bar
       * Tags
    * State: tags
-   * Route: /tags
-![Left Pane Overview](https://github.com/gbphelps/nW_sandbox/blob/master/Wireframes/Left%20pane.png)
-![Notes Header](https://github.com/gbphelps/nW_sandbox/blob/master/Wireframes/Notes%20header.png)
-![Notes Pane](https://github.com/gbphelps/nW_sandbox/blob/master/Wireframes/notes.png)
-![Reminders](https://github.com/gbphelps/nW_sandbox/blob/master/Wireframes/notifications.png)
+   * Route: /tags   
+   ![Left Pane Overview](https://github.com/gbphelps/nW_sandbox/blob/master/Wireframes/Left%20pane.png)
+
 
 
 # Editing Field
