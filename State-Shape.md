@@ -1,7 +1,6 @@
 Session
 * current_user_id
 * email
-* password_digest
 * session_token
 * propic_url
 * notebook_ids (array)
@@ -60,7 +59,13 @@ Tags
             tag_ids: [1,2]
          }
       }
+      user: {
+         id: 1,
+         email: 'gbphelps2@gmail.com',
+         session_token: 'STRING',
+         propic_url: 'URL',
+         notebook_ids: [1]
+      }
    }
-
 }
 ```
