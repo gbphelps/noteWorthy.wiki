@@ -78,5 +78,7 @@
    * Route
       * Signup: /users/new 
       * Login: /login
+
+## Login / Signup Page
 ![Login/Signup Page](https://github.com/gbphelps/nW_sandbox/blob/master/Wireframes/Login.png)
       
