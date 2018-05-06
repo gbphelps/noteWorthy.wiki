@@ -16,18 +16,26 @@
 
 # Left Pane
  * Notes Pane
-   ![Notes Header](https://github.com/gbphelps/nW_sandbox/blob/master/Wireframes/Notes%20header.png)
+  
    * Components:
       * Notifications
-      ![Notifications](https://github.com/gbphelps/nW_sandbox/blob/master/Wireframes/notifications.png)
       * Notes
-      ![Notes Pane](https://github.com/gbphelps/nW_sandbox/blob/master/Wireframes/notes.png)
-
-   * State:
+  * State:
      * Notes
      * Notebooks
      * Notifications
    * Route: /notes
+
+## Notes Pane: Header
+![Notes Header](https://github.com/gbphelps/nW_sandbox/blob/master/Wireframes/Notes%20header.png)
+
+## Notes Pane: Notifitications/Reminders
+![Notifications](https://github.com/gbphelps/nW_sandbox/blob/master/Wireframes/notifications.png)
+
+## Notes Pane: Note List
+![Notes Pane](https://github.com/gbphelps/nW_sandbox/blob/master/Wireframes/notes.png)
+
+___
  * Notebook Pane
    * Components:
       * Search Bar
