@@ -28,4 +28,5 @@ TagJoins
 * tag_id
 
 Images
-* url
+* note_id
+* image_url
