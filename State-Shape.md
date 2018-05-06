@@ -1,12 +1,10 @@
-Users
+Session
+* current_user_id
 * email
 * password_digest
 * session_token
 * propic_url
 * notebook_ids (array)
-
-Session
-* current_user_id
 
 Notebooks
 * user_id
@@ -30,8 +28,39 @@ Tags
 * tagged_note_ids (array)
 
 ```js
-const hello = {
-   'hello',
-   'world
-};
+{
+   entities: {
+      notebooks: {
+         1: {
+            id: 1,
+            shortcut: false,
+            shared: false,
+            default: false
+         },
+         2: {
+            id: 1,
+            shortcut: false,
+            shared: false,
+            default: false
+         }
+      },
+      notes: {
+         1: {
+            id: 1,
+            notebook_id: 1,
+            author_id: 1,
+            shortcut: false,
+            title: '...',
+            body: '...',
+         }
+      },
+      tags: {
+         1: {
+            title: 'tag',
+            tag_ids: [1,2]
+         }
+      }
+   }
+
+}
 ```
