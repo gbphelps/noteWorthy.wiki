@@ -11,10 +11,12 @@
    * State:
       * Session
 # Left Pane
+![Left Pane Overview](https://github.com/gbphelps/nW_sandbox/blob/master/Wireframes/Left%20pane.png)
  * Notes Pane
    * Components:
       * Reminders
       * Notes
+![Notes Pane](https://github.com/gbphelps/nW_sandbox/blob/master/Wireframes/notes.png)
    * State:
      * Notes
      * Notebooks
