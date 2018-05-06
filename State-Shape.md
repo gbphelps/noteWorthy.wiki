@@ -28,3 +28,10 @@ Notes
 Tags 
 * title
 * tagged_note_ids (array)
+
+```js
+const hello = {
+   'hello',
+   'world
+};
+```
