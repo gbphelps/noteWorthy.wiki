@@ -1,5 +1,5 @@
-Session
-* current_user_id
+Current User
+* id
 * email
 * session_token
 * propic_url
