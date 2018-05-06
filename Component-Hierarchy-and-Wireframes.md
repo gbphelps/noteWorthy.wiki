@@ -11,6 +11,7 @@
    * State:
       * Session
 
+## Nav Bar
 ![Nav Bar](https://github.com/gbphelps/nW_sandbox/blob/master/Wireframes/Nav%20bar.png)
 
 
@@ -35,7 +36,7 @@
 ## Notes Pane: Note List
 ![Notes Pane](https://github.com/gbphelps/nW_sandbox/blob/master/Wireframes/notes.png)
 
-___
+
  * Notebook Pane
    * Components:
       * Search Bar
@@ -49,7 +50,9 @@ ___
       * Tags
    * State: tags
    * Route: /tags   
-   ![Left Pane Overview](https://github.com/gbphelps/nW_sandbox/blob/master/Wireframes/Left%20pane.png)
+
+## Left Pane: Overview of Navigation Menus
+![Left Pane Overview](https://github.com/gbphelps/nW_sandbox/blob/master/Wireframes/Left%20pane.png)
 
 
 
