@@ -3,6 +3,10 @@
       * Nav Bar
       * Left Pane (conditional logic for render)
       * Rich Text Editing Field
+
+## Basic Single-Page Grid
+![Basic Layout](https://github.com/gbphelps/nW_sandbox/blob/master/Wireframes/basic%20layout.png)
+
 # Nav Bar
    * Components
       * Menu 1
