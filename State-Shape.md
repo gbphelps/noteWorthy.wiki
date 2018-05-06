@@ -26,6 +26,8 @@ Tags
 * title
 * tagged_note_ids (array)
 
+
+# Sample State
 ```js
 {
    entities: {
