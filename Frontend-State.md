@@ -30,6 +30,15 @@ Tags
 # Sample State
 ```js
 {
+   session: {
+      user: {
+         id: 1,
+         email: 'gbphelps2@gmail.com',
+         session_token: 'STRING',
+         propic_url: 'URL',
+         notebook_ids: [1]
+      }
+   },
    entities: {
       notebooks: {
          1: {
@@ -60,13 +69,6 @@ Tags
             title: 'tag',
             tag_ids: [1,2]
          }
-      }
-      user: {
-         id: 1,
-         email: 'gbphelps2@gmail.com',
-         session_token: 'STRING',
-         propic_url: 'URL',
-         notebook_ids: [1]
       }
    }
 }
