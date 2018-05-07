@@ -25,7 +25,3 @@ Tags
 Taggings
 * note_id
 * tag_id
-
-Images
-* note_id
-* image_url
