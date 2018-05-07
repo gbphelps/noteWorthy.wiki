@@ -12,7 +12,6 @@ Notebooks
 
 Notes
 * notebook_id
-* (author_id) - potentially redundant
 * title
 * body
 * shortcut: boolean
