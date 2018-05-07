@@ -1,4 +1,4 @@
-Front-end
+# Front-end
 
 * /users/new
    * signup
@@ -16,18 +16,19 @@ Front-end
 
 
 
-Back-end
+# Back-end
 
-api/session (POST, DELETE)
-
-api/users (GET, POST)
-api/users/:id (PATCH, DELETE)
-
-api/notebooks (GET, POST)
-api/notebooks/:id (PATCH, DELETE)
-
-api/notes (GET, POST)
-api/notes/:id (PATCH, DELETE)
-
-api/tags (GET, POST)
-api/tags/:id (PATCH,DELETE,GET)
+* Session
+   * api/session (POST, DELETE)
+* Users
+   * api/users (GET, POST)
+   * api/users/:id (PATCH, DELETE)
+* Notebooks
+   * api/notebooks (GET, POST)
+   * api/notebooks/:id (PATCH, DELETE)
+* Notes
+   * api/notes (GET, POST)
+   * api/notes/:id (PATCH, DELETE)
+* Tags
+   * api/tags (GET, POST)
+   * api/tags/:id (PATCH,DELETE,GET)
