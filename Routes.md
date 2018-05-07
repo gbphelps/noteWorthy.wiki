@@ -18,17 +18,16 @@ Front-end
 
 Back-end
 
-* api/sessions/new
-* api/users/new
+api/session (POST, DELETE)
 
-* api/users
-   * user index
-* api/notebooks
-   * notebook index
-* api/notes
-   * notes index
-* api/tags
-   * tags index
+api/users (GET, POST)
+api/users/:id (PATCH, DELETE)
 
-api/users/:id/show
-   * get info for single user
+api/notebooks (GET, POST)
+api/notebooks/:id (PATCH, DELETE)
+
+api/notes (GET, POST)
+api/notes/:id (PATCH, DELETE)
+
+api/tags (GET, POST)
+api/tags/:id (PATCH,DELETE,GET)
