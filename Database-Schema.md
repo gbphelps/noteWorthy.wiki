@@ -16,7 +16,6 @@ Notes
 * body
 * shortcut: boolean
 * timestamps
-* future_state_id
 * shared: boolean
 
 Tags
