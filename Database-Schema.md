@@ -22,7 +22,7 @@ Notes
 Tags
 * title
 
-TagJoins
+Taggings
 * note_id
 * tag_id
 
