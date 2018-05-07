@@ -6,14 +6,12 @@ Current User
 * notebook_ids (array)
 
 Notebooks
-* user_id
 * shortcut: boolean
 * shared: boolean
 * default: boolean
 
 Notes
 * notebook_id
-* author_id
 * title
 * body
 * shortcut: boolean
