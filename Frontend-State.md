@@ -1,9 +1,9 @@
 Current User
 * id
 * email
-* session_token
-* propic_url
-* notebook_ids (array)
+* sessionToken
+* propicUrl
+* notebookIds (array)
 
 Notebooks
 * shortcut: boolean
@@ -11,14 +11,14 @@ Notebooks
 * default: boolean
 
 Notes
-* notebook_id
+* notebookId
 * title
 * body
 * shortcut: boolean
 * timestamps
 * shared: boolean
-* tag_ids (array)
-* historical_state_ids (array)
+* tagIds (array)
+* historicalStateIds (array)
 
 Tags 
 * title
